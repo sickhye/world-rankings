@@ -1,0 +1,3406 @@
+{
+  "source": "https://stat.link/mrq53f",
+  "table": "Table I.B1.2a.37",
+  "retrieved": "2026-12-05",
+  "years": {
+    "2000": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "FI",
+          "english": "Finland",
+          "value": 546.46914
+        },
+        {
+          "rank": 2,
+          "code": "CA",
+          "english": "Canada",
+          "value": 534.31272
+        },
+        {
+          "rank": 3,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 528.7997300000001
+        },
+        {
+          "rank": 4,
+          "code": "AU",
+          "english": "Australia",
+          "value": 528.2785
+        },
+        {
+          "rank": 5,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 526.6686500000001
+        },
+        {
+          "rank": 6,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 525.4559,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 7,
+          "code": "KR",
+          "english": "Korea",
+          "value": 524.7543000000001
+        },
+        {
+          "rank": 8,
+          "code": "JP",
+          "english": "Japan",
+          "value": 522.2349300000001
+        },
+        {
+          "rank": 9,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 516.33119
+        },
+        {
+          "rank": 10,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 507.12589
+        },
+        {
+          "rank": 11,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 506.93046000000004
+        },
+        {
+          "rank": 12,
+          "code": "NO",
+          "english": "Norway",
+          "value": 505.28099000000003
+        },
+        {
+          "rank": 13,
+          "code": "FR",
+          "english": "France",
+          "value": 504.74239000000006
+        },
+        {
+          "rank": 14,
+          "code": "US",
+          "english": "United States",
+          "value": 504.41969000000006
+        },
+        {
+          "rank": 15,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 496.87097000000006
+        },
+        {
+          "rank": 16,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 494.37162000000006
+        },
+        {
+          "rank": 17,
+          "code": "ES",
+          "english": "Spain",
+          "value": 492.55297
+        },
+        {
+          "rank": 18,
+          "code": "AT",
+          "english": "Austria",
+          "value": 492.05601
+        },
+        {
+          "rank": 19,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 491.57703000000004
+        },
+        {
+          "rank": 20,
+          "code": "IT",
+          "english": "Italy",
+          "value": 487.46965000000006
+        },
+        {
+          "rank": 21,
+          "code": "DE",
+          "english": "Germany",
+          "value": 483.99082000000004
+        },
+        {
+          "rank": 22,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 479.96678
+        },
+        {
+          "rank": 23,
+          "code": "PL",
+          "english": "Poland",
+          "value": 479.12169000000006
+        },
+        {
+          "rank": 24,
+          "code": "GR",
+          "english": "Greece",
+          "value": 473.79885
+        },
+        {
+          "rank": 25,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 470.15462
+        },
+        {
+          "rank": 26,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 458.07108000000005
+        },
+        {
+          "rank": 27,
+          "code": "IL",
+          "english": "Israel",
+          "value": 452.17240000000004
+        },
+        {
+          "rank": 28,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 441.24582000000004
+        },
+        {
+          "rank": 29,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 430.68387
+        },
+        {
+          "rank": 30,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 430.40343
+        },
+        {
+          "rank": 31,
+          "code": "RO",
+          "english": "Romania",
+          "value": 427.93151000000006
+        },
+        {
+          "rank": 32,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 421.96063000000004
+        },
+        {
+          "rank": 33,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 418.25070000000005
+        },
+        {
+          "rank": 34,
+          "code": "CL",
+          "english": "Chile",
+          "value": 409.55678000000006
+        },
+        {
+          "rank": 35,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 396.02908
+        },
+        {
+          "rank": 36,
+          "code": "MK",
+          "english": "North Macedonia",
+          "value": 372.50914
+        },
+        {
+          "rank": 37,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 370.61466
+        },
+        {
+          "rank": 38,
+          "code": "AL",
+          "english": "Albania",
+          "value": 348.84951
+        },
+        {
+          "rank": 39,
+          "code": "PE",
+          "english": "Peru",
+          "value": 327.08484000000004
+        }
+      ]
+    },
+    "2003": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "FI",
+          "english": "Finland",
+          "value": 543.46254
+        },
+        {
+          "rank": 2,
+          "code": "KR",
+          "english": "Korea",
+          "value": 534.09126
+        },
+        {
+          "rank": 3,
+          "code": "CA",
+          "english": "Canada",
+          "value": 527.9136100000001
+        },
+        {
+          "rank": 4,
+          "code": "AU",
+          "english": "Australia",
+          "value": 525.42701
+        },
+        {
+          "rank": 5,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 521.55151
+        },
+        {
+          "rank": 6,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 515.48008
+        },
+        {
+          "rank": 7,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 514.26741
+        },
+        {
+          "rank": 8,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 513.11897
+        },
+        {
+          "rank": 9,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 509.53515000000004,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 10,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 506.98733000000004
+        },
+        {
+          "rank": 11,
+          "code": "NO",
+          "english": "Norway",
+          "value": 499.74023000000005
+        },
+        {
+          "rank": 12,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 499.12140000000005
+        },
+        {
+          "rank": 13,
+          "code": "JP",
+          "english": "Japan",
+          "value": 498.10521000000006
+        },
+        {
+          "rank": 14,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 497.64008000000007,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 15,
+          "code": "PL",
+          "english": "Poland",
+          "value": 496.60527
+        },
+        {
+          "rank": 16,
+          "code": "FR",
+          "english": "France",
+          "value": 496.18878000000007
+        },
+        {
+          "rank": 17,
+          "code": "US",
+          "english": "United States",
+          "value": 495.18587
+        },
+        {
+          "rank": 18,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 492.32338000000004
+        },
+        {
+          "rank": 19,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 491.74696000000006
+        },
+        {
+          "rank": 20,
+          "code": "DE",
+          "english": "Germany",
+          "value": 491.35800000000006
+        },
+        {
+          "rank": 21,
+          "code": "AT",
+          "english": "Austria",
+          "value": 490.69324000000006
+        },
+        {
+          "rank": 22,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 490.56253000000004
+        },
+        {
+          "rank": 23,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 488.54228000000006
+        },
+        {
+          "rank": 24,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 481.86969000000005
+        },
+        {
+          "rank": 25,
+          "code": "ES",
+          "english": "Spain",
+          "value": 480.53799000000004
+        },
+        {
+          "rank": 26,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 479.42258000000004
+        },
+        {
+          "rank": 27,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 477.56865000000005
+        },
+        {
+          "rank": 28,
+          "code": "IT",
+          "english": "Italy",
+          "value": 475.66158
+        },
+        {
+          "rank": 29,
+          "code": "GR",
+          "english": "Greece",
+          "value": 472.26688
+        },
+        {
+          "rank": 30,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 469.15903000000003
+        },
+        {
+          "rank": 31,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 440.97099000000003
+        },
+        {
+          "rank": 32,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 434.14976
+        },
+        {
+          "rank": 33,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 419.91483000000005
+        },
+        {
+          "rank": 34,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 402.79628
+        },
+        {
+          "rank": 35,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 399.72193000000004
+        },
+        {
+          "rank": 36,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 381.59036000000003
+        }
+      ]
+    },
+    "2006": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "KR",
+          "english": "Korea",
+          "value": 556.02191
+        },
+        {
+          "rank": 2,
+          "code": "FI",
+          "english": "Finland",
+          "value": 546.86828
+        },
+        {
+          "rank": 3,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 536.0655700000001,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 4,
+          "code": "CA",
+          "english": "Canada",
+          "value": 527.0113
+        },
+        {
+          "rank": 5,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 521.03265
+        },
+        {
+          "rank": 6,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 517.3132400000001
+        },
+        {
+          "rank": 7,
+          "code": "AU",
+          "english": "Australia",
+          "value": 512.8932900000001
+        },
+        {
+          "rank": 8,
+          "code": "PL",
+          "english": "Poland",
+          "value": 507.63953000000004
+        },
+        {
+          "rank": 9,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 507.31288000000006
+        },
+        {
+          "rank": 10,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 506.74697000000003
+        },
+        {
+          "rank": 11,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 500.90059
+        },
+        {
+          "rank": 12,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 500.74976000000004
+        },
+        {
+          "rank": 13,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 499.27778000000006
+        },
+        {
+          "rank": 14,
+          "code": "JP",
+          "english": "Japan",
+          "value": 497.95707000000004
+        },
+        {
+          "rank": 15,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 496.23542000000003,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 16,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 495.08351000000005
+        },
+        {
+          "rank": 17,
+          "code": "DE",
+          "english": "Germany",
+          "value": 494.94442000000004
+        },
+        {
+          "rank": 18,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 494.48298000000005
+        },
+        {
+          "rank": 19,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 494.40904000000006
+        },
+        {
+          "rank": 20,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 492.28781000000004,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 21,
+          "code": "AT",
+          "english": "Austria",
+          "value": 490.19398000000007
+        },
+        {
+          "rank": 22,
+          "code": "FR",
+          "english": "France",
+          "value": 487.70625000000007
+        },
+        {
+          "rank": 23,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 484.44527000000005
+        },
+        {
+          "rank": 24,
+          "code": "NO",
+          "english": "Norway",
+          "value": 484.29256000000004
+        },
+        {
+          "rank": 25,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 482.71516
+        },
+        {
+          "rank": 26,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 482.37452
+        },
+        {
+          "rank": 27,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 479.49184
+        },
+        {
+          "rank": 28,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 479.36654000000004
+        },
+        {
+          "rank": 29,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 477.36424000000005
+        },
+        {
+          "rank": 30,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 472.30431000000004
+        },
+        {
+          "rank": 31,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 470.07076000000006
+        },
+        {
+          "rank": 32,
+          "code": "IT",
+          "english": "Italy",
+          "value": 468.52311000000003
+        },
+        {
+          "rank": 33,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 466.34977000000003
+        },
+        {
+          "rank": 34,
+          "code": "ES",
+          "english": "Spain",
+          "value": 460.83011000000005
+        },
+        {
+          "rank": 35,
+          "code": "GR",
+          "english": "Greece",
+          "value": 459.71118
+        },
+        {
+          "rank": 36,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 447.14113000000003
+        },
+        {
+          "rank": 37,
+          "code": "CL",
+          "english": "Chile",
+          "value": 442.09135000000003
+        },
+        {
+          "rank": 38,
+          "code": "IL",
+          "english": "Israel",
+          "value": 438.67228000000006
+        },
+        {
+          "rank": 39,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 416.75176000000005
+        },
+        {
+          "rank": 40,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 412.51673000000005
+        },
+        {
+          "rank": 41,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 410.49645000000004
+        },
+        {
+          "rank": 42,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 401.93498000000005
+        },
+        {
+          "rank": 43,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 401.02751
+        },
+        {
+          "rank": 44,
+          "code": "RO",
+          "english": "Romania",
+          "value": 395.93174000000005
+        },
+        {
+          "rank": 45,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 392.93283
+        },
+        {
+          "rank": 46,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 392.88511000000005
+        },
+        {
+          "rank": 47,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 391.97545
+        },
+        {
+          "rank": 48,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 385.30804
+        },
+        {
+          "rank": 49,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 373.72377000000006
+        },
+        {
+          "rank": 50,
+          "code": "AZ",
+          "english": "Azerbaijan",
+          "value": 352.89185000000003
+        },
+        {
+          "rank": 51,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 312.21346
+        },
+        {
+          "rank": 52,
+          "code": "KG",
+          "english": "Kyrgyzstan",
+          "value": 284.70659
+        }
+      ]
+    },
+    "2009": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "KR",
+          "english": "Korea",
+          "value": 539.2674800000001
+        },
+        {
+          "rank": 2,
+          "code": "FI",
+          "english": "Finland",
+          "value": 535.8779800000001
+        },
+        {
+          "rank": 3,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 533.1512700000001,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 4,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 525.89652
+        },
+        {
+          "rank": 5,
+          "code": "CA",
+          "english": "Canada",
+          "value": 524.24183
+        },
+        {
+          "rank": 6,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 520.8800100000001
+        },
+        {
+          "rank": 7,
+          "code": "JP",
+          "english": "Japan",
+          "value": 519.8577200000001
+        },
+        {
+          "rank": 8,
+          "code": "AU",
+          "english": "Australia",
+          "value": 514.90066
+        },
+        {
+          "rank": 9,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 508.40372
+        },
+        {
+          "rank": 10,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 505.9458
+        },
+        {
+          "rank": 11,
+          "code": "NO",
+          "english": "Norway",
+          "value": 503.23002
+        },
+        {
+          "rank": 12,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 500.96187000000003
+        },
+        {
+          "rank": 13,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 500.50021000000004
+        },
+        {
+          "rank": 14,
+          "code": "PL",
+          "english": "Poland",
+          "value": 500.47848000000005
+        },
+        {
+          "rank": 15,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 500.28332000000006
+        },
+        {
+          "rank": 16,
+          "code": "US",
+          "english": "United States",
+          "value": 499.82682000000005
+        },
+        {
+          "rank": 17,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 497.44942000000003
+        },
+        {
+          "rank": 18,
+          "code": "DE",
+          "english": "Germany",
+          "value": 497.30506
+        },
+        {
+          "rank": 19,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 495.63911
+        },
+        {
+          "rank": 20,
+          "code": "FR",
+          "english": "France",
+          "value": 495.61654000000004
+        },
+        {
+          "rank": 21,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 495.24047,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 22,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 494.91616000000005
+        },
+        {
+          "rank": 23,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 494.18201000000005
+        },
+        {
+          "rank": 24,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 494.17875000000004
+        },
+        {
+          "rank": 25,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 489.33492000000007
+        },
+        {
+          "rank": 26,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 486.63535,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 27,
+          "code": "IT",
+          "english": "Italy",
+          "value": 486.0511
+        },
+        {
+          "rank": 28,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 483.96015000000006
+        },
+        {
+          "rank": 29,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 483.08204000000006
+        },
+        {
+          "rank": 30,
+          "code": "GR",
+          "english": "Greece",
+          "value": 482.77624000000003
+        },
+        {
+          "rank": 31,
+          "code": "ES",
+          "english": "Spain",
+          "value": 481.04233000000005
+        },
+        {
+          "rank": 32,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 478.18672000000004
+        },
+        {
+          "rank": 33,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 477.44335000000007
+        },
+        {
+          "rank": 34,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 475.74889
+        },
+        {
+          "rank": 35,
+          "code": "IL",
+          "english": "Israel",
+          "value": 473.98995
+        },
+        {
+          "rank": 36,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 472.17339000000004
+        },
+        {
+          "rank": 37,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 468.44273000000004
+        },
+        {
+          "rank": 38,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 464.19438
+        },
+        {
+          "rank": 39,
+          "code": "CL",
+          "english": "Chile",
+          "value": 449.36961
+        },
+        {
+          "rank": 40,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 442.58090000000004
+        },
+        {
+          "rank": 41,
+          "code": "MT",
+          "english": "Malta",
+          "value": 442.05234
+        },
+        {
+          "rank": 42,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 442.0167
+        },
+        {
+          "rank": 43,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 431.41611000000006
+        },
+        {
+          "rank": 44,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 429.08109
+        },
+        {
+          "rank": 45,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 425.81336000000005
+        },
+        {
+          "rank": 46,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 425.2653
+        },
+        {
+          "rank": 47,
+          "code": "RO",
+          "english": "Romania",
+          "value": 424.45833000000005
+        },
+        {
+          "rank": 48,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 421.37441
+        },
+        {
+          "rank": 49,
+          "code": "MY",
+          "english": "Malaysia",
+          "value": 413.81204
+        },
+        {
+          "rank": 50,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 413.1815
+        },
+        {
+          "rank": 51,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 411.75493000000006
+        },
+        {
+          "rank": 52,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 407.54777
+        },
+        {
+          "rank": 53,
+          "code": "MU",
+          "english": "Mauritius",
+          "value": 406.57181
+        },
+        {
+          "rank": 54,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 401.70520000000005
+        },
+        {
+          "rank": 55,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 398.26088000000004
+        },
+        {
+          "rank": 56,
+          "code": "KZ",
+          "english": "Kazakhstan",
+          "value": 390.41008000000005
+        },
+        {
+          "rank": 57,
+          "code": "MD",
+          "english": "Moldova",
+          "value": 388.07770000000005
+        },
+        {
+          "rank": 58,
+          "code": "AL",
+          "english": "Albania",
+          "value": 384.81660000000005
+        },
+        {
+          "rank": 59,
+          "code": "GE",
+          "english": "Georgia",
+          "value": 374.25984000000005
+        },
+        {
+          "rank": 60,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 371.71603000000005
+        },
+        {
+          "rank": 61,
+          "code": "PE",
+          "english": "Peru",
+          "value": 369.69576
+        },
+        {
+          "rank": 62,
+          "code": "AZ",
+          "english": "Azerbaijan",
+          "value": 361.51532000000003
+        },
+        {
+          "rank": 63,
+          "code": "KG",
+          "english": "Kyrgyzstan",
+          "value": 314.01989000000003
+        }
+      ]
+    },
+    "2012": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 544.60009,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 2,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 542.2158300000001
+        },
+        {
+          "rank": 3,
+          "code": "JP",
+          "english": "Japan",
+          "value": 538.0514800000001
+        },
+        {
+          "rank": 4,
+          "code": "KR",
+          "english": "Korea",
+          "value": 535.7904900000001
+        },
+        {
+          "rank": 5,
+          "code": "FI",
+          "english": "Finland",
+          "value": 524.0216700000001
+        },
+        {
+          "rank": 6,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 523.17321
+        },
+        {
+          "rank": 7,
+          "code": "CA",
+          "english": "Canada",
+          "value": 523.124
+        },
+        {
+          "rank": 8,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 523.1189,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 9,
+          "code": "PL",
+          "english": "Poland",
+          "value": 518.1868800000001
+        },
+        {
+          "rank": 10,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 516.2941800000001
+        },
+        {
+          "rank": 11,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 512.1867900000001
+        },
+        {
+          "rank": 12,
+          "code": "AU",
+          "english": "Australia",
+          "value": 511.80400000000003
+        },
+        {
+          "rank": 13,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 511.22997000000004
+        },
+        {
+          "rank": 14,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 509.04025
+        },
+        {
+          "rank": 15,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 508.94926000000004,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 16,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 508.61788
+        },
+        {
+          "rank": 17,
+          "code": "DE",
+          "english": "Germany",
+          "value": 507.67653
+        },
+        {
+          "rank": 18,
+          "code": "FR",
+          "english": "France",
+          "value": 505.48148000000003
+        },
+        {
+          "rank": 19,
+          "code": "NO",
+          "english": "Norway",
+          "value": 503.93669000000006
+        },
+        {
+          "rank": 20,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 499.32312
+        },
+        {
+          "rank": 21,
+          "code": "US",
+          "english": "United States",
+          "value": 497.58172
+        },
+        {
+          "rank": 22,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 496.13088000000005
+        },
+        {
+          "rank": 23,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 492.88974
+        },
+        {
+          "rank": 24,
+          "code": "IT",
+          "english": "Italy",
+          "value": 489.75440000000003
+        },
+        {
+          "rank": 25,
+          "code": "AT",
+          "english": "Austria",
+          "value": 489.60934000000003
+        },
+        {
+          "rank": 26,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 488.69441000000006
+        },
+        {
+          "rank": 27,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 488.46133000000003
+        },
+        {
+          "rank": 28,
+          "code": "ES",
+          "english": "Spain",
+          "value": 487.93918
+        },
+        {
+          "rank": 29,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 487.80704000000003
+        },
+        {
+          "rank": 30,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 487.75769
+        },
+        {
+          "rank": 31,
+          "code": "IL",
+          "english": "Israel",
+          "value": 485.80321000000004
+        },
+        {
+          "rank": 32,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 484.56503000000004
+        },
+        {
+          "rank": 33,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 483.33501
+        },
+        {
+          "rank": 34,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 482.52244
+        },
+        {
+          "rank": 35,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 481.31628000000006
+        },
+        {
+          "rank": 36,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 477.30661000000003
+        },
+        {
+          "rank": 37,
+          "code": "GR",
+          "english": "Greece",
+          "value": 477.19718000000006
+        },
+        {
+          "rank": 38,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 475.49147000000005
+        },
+        {
+          "rank": 39,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 462.76703000000003
+        },
+        {
+          "rank": 40,
+          "code": "CY",
+          "english": "Cyprus",
+          "value": 448.95298
+        },
+        {
+          "rank": 41,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 446.13020000000006
+        },
+        {
+          "rank": 42,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 441.70374000000004
+        },
+        {
+          "rank": 43,
+          "code": "CL",
+          "english": "Chile",
+          "value": 441.39816
+        },
+        {
+          "rank": 44,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 441.21993000000003
+        },
+        {
+          "rank": 45,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 440.54781
+        },
+        {
+          "rank": 46,
+          "code": "RO",
+          "english": "Romania",
+          "value": 437.59949000000006
+        },
+        {
+          "rank": 47,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 436.12573000000003
+        },
+        {
+          "rank": 48,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 423.55376
+        },
+        {
+          "rank": 49,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 422.11135
+        },
+        {
+          "rank": 50,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 411.34892
+        },
+        {
+          "rank": 51,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 406.53316
+        },
+        {
+          "rank": 52,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 403.40253
+        },
+        {
+          "rank": 53,
+          "code": "MY",
+          "english": "Malaysia",
+          "value": 398.19606000000005
+        },
+        {
+          "rank": 54,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 396.12009
+        },
+        {
+          "rank": 55,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 395.97912
+        },
+        {
+          "rank": 56,
+          "code": "AL",
+          "english": "Albania",
+          "value": 393.96425000000005
+        },
+        {
+          "rank": 57,
+          "code": "KZ",
+          "english": "Kazakhstan",
+          "value": 392.73623000000003
+        },
+        {
+          "rank": 58,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 387.50413000000003
+        },
+        {
+          "rank": 59,
+          "code": "PE",
+          "english": "Peru",
+          "value": 384.15122
+        }
+      ]
+    },
+    "2015": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 535.1001500000001
+        },
+        {
+          "rank": 2,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 526.67534,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 3,
+          "code": "CA",
+          "english": "Canada",
+          "value": 526.66781
+        },
+        {
+          "rank": 4,
+          "code": "FI",
+          "english": "Finland",
+          "value": 526.42475
+        },
+        {
+          "rank": 5,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 520.81484
+        },
+        {
+          "rank": 6,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 519.1428500000001
+        },
+        {
+          "rank": 7,
+          "code": "KR",
+          "english": "Korea",
+          "value": 517.4367100000001
+        },
+        {
+          "rank": 8,
+          "code": "JP",
+          "english": "Japan",
+          "value": 515.95848
+        },
+        {
+          "rank": 9,
+          "code": "NO",
+          "english": "Norway",
+          "value": 513.19117
+        },
+        {
+          "rank": 10,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 509.27071000000007
+        },
+        {
+          "rank": 11,
+          "code": "DE",
+          "english": "Germany",
+          "value": 509.10414000000003
+        },
+        {
+          "rank": 12,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 508.69052000000005,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 13,
+          "code": "PL",
+          "english": "Poland",
+          "value": 505.69707000000005
+        },
+        {
+          "rank": 14,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 505.21588
+        },
+        {
+          "rank": 15,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 502.95905000000005
+        },
+        {
+          "rank": 16,
+          "code": "AU",
+          "english": "Australia",
+          "value": 502.90056000000004
+        },
+        {
+          "rank": 17,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 500.15561
+        },
+        {
+          "rank": 18,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 499.81458000000003
+        },
+        {
+          "rank": 19,
+          "code": "FR",
+          "english": "France",
+          "value": 499.30614
+        },
+        {
+          "rank": 20,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 498.52419000000003
+        },
+        {
+          "rank": 21,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 498.12891
+        },
+        {
+          "rank": 22,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 497.97193000000004
+        },
+        {
+          "rank": 23,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 497.09909000000005,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 24,
+          "code": "US",
+          "english": "United States",
+          "value": 496.93510000000003
+        },
+        {
+          "rank": 25,
+          "code": "ES",
+          "english": "Spain",
+          "value": 495.57644000000005
+        },
+        {
+          "rank": 26,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 492.19823
+        },
+        {
+          "rank": 27,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 487.7581
+        },
+        {
+          "rank": 28,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 487.25014000000004
+        },
+        {
+          "rank": 29,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 486.86319000000003
+        },
+        {
+          "rank": 30,
+          "code": "AT",
+          "english": "Austria",
+          "value": 484.86560000000003
+        },
+        {
+          "rank": 31,
+          "code": "IT",
+          "english": "Italy",
+          "value": 484.75800000000004
+        },
+        {
+          "rank": 32,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 481.52554000000003
+        },
+        {
+          "rank": 33,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 481.43910000000005
+        },
+        {
+          "rank": 34,
+          "code": "IL",
+          "english": "Israel",
+          "value": 478.96064
+        },
+        {
+          "rank": 35,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 472.40655000000004
+        },
+        {
+          "rank": 36,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 469.52326000000005
+        },
+        {
+          "rank": 37,
+          "code": "GR",
+          "english": "Greece",
+          "value": 467.03954000000004
+        },
+        {
+          "rank": 38,
+          "code": "CL",
+          "english": "Chile",
+          "value": 458.57088000000005
+        },
+        {
+          "rank": 39,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 452.51434000000006
+        },
+        {
+          "rank": 40,
+          "code": "MT",
+          "english": "Malta",
+          "value": 446.66614000000004
+        },
+        {
+          "rank": 41,
+          "code": "CY",
+          "english": "Cyprus",
+          "value": 442.83143
+        },
+        {
+          "rank": 42,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 436.57213
+        },
+        {
+          "rank": 43,
+          "code": "RO",
+          "english": "Romania",
+          "value": 433.61660000000006
+        },
+        {
+          "rank": 44,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 433.54229000000004
+        },
+        {
+          "rank": 45,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 431.71753
+        },
+        {
+          "rank": 46,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 428.33509000000004
+        },
+        {
+          "rank": 47,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 427.48755000000006
+        },
+        {
+          "rank": 48,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 426.88448000000005
+        },
+        {
+          "rank": 49,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 424.90517000000006
+        },
+        {
+          "rank": 50,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 423.27648000000005
+        },
+        {
+          "rank": 51,
+          "code": "MD",
+          "english": "Moldova",
+          "value": 416.22926
+        },
+        {
+          "rank": 52,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 409.13012000000003
+        },
+        {
+          "rank": 53,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 407.34859000000006
+        },
+        {
+          "rank": 54,
+          "code": "AL",
+          "english": "Albania",
+          "value": 405.25876000000005
+        },
+        {
+          "rank": 55,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 401.88733
+        },
+        {
+          "rank": 56,
+          "code": "GE",
+          "english": "Georgia",
+          "value": 401.28814000000006
+        },
+        {
+          "rank": 57,
+          "code": "PE",
+          "english": "Peru",
+          "value": 397.54144
+        },
+        {
+          "rank": 58,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 397.25949
+        },
+        {
+          "rank": 59,
+          "code": "DO",
+          "english": "Dominican Republic",
+          "value": 357.7377
+        },
+        {
+          "rank": 60,
+          "code": "MK",
+          "english": "North Macedonia",
+          "value": 351.74155
+        },
+        {
+          "rank": 61,
+          "code": "XK",
+          "english": "Kosovo",
+          "value": 347.1259
+        },
+        {
+          "rank": 62,
+          "code": "LB",
+          "english": "Lebanon",
+          "value": 346.54898000000003
+        }
+      ]
+    },
+    "2018": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "CN",
+          "english": "B-S-J-Z (China)",
+          "value": 555.2362400000001,
+          "displayName": "中国（北京・上海・江蘇・浙江）"
+        },
+        {
+          "rank": 2,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 549.4647100000001
+        },
+        {
+          "rank": 3,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 525.11617,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 4,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 524.28312,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 5,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 523.01702
+        },
+        {
+          "rank": 6,
+          "code": "CA",
+          "english": "Canada",
+          "value": 520.0855200000001
+        },
+        {
+          "rank": 7,
+          "code": "FI",
+          "english": "Finland",
+          "value": 520.07875
+        },
+        {
+          "rank": 8,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 518.0784600000001
+        },
+        {
+          "rank": 9,
+          "code": "KR",
+          "english": "Korea",
+          "value": 514.0522900000001
+        },
+        {
+          "rank": 10,
+          "code": "PL",
+          "english": "Poland",
+          "value": 511.85570000000007
+        },
+        {
+          "rank": 11,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 505.78522000000004
+        },
+        {
+          "rank": 12,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 505.72728000000006
+        },
+        {
+          "rank": 13,
+          "code": "US",
+          "english": "United States",
+          "value": 505.35277
+        },
+        {
+          "rank": 14,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 503.92811000000006
+        },
+        {
+          "rank": 15,
+          "code": "JP",
+          "english": "Japan",
+          "value": 503.85604000000006
+        },
+        {
+          "rank": 16,
+          "code": "AU",
+          "english": "Australia",
+          "value": 502.63172000000003
+        },
+        {
+          "rank": 17,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 502.60115,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 18,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 501.12993000000006
+        },
+        {
+          "rank": 19,
+          "code": "NO",
+          "english": "Norway",
+          "value": 499.45096000000007
+        },
+        {
+          "rank": 20,
+          "code": "DE",
+          "english": "Germany",
+          "value": 498.27926
+        },
+        {
+          "rank": 21,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 495.34562000000005
+        },
+        {
+          "rank": 22,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 492.86444000000006
+        },
+        {
+          "rank": 23,
+          "code": "FR",
+          "english": "France",
+          "value": 492.60648000000003
+        },
+        {
+          "rank": 24,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 491.80079000000006
+        },
+        {
+          "rank": 25,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 490.21882000000005
+        },
+        {
+          "rank": 26,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 484.78373000000005
+        },
+        {
+          "rank": 27,
+          "code": "AT",
+          "english": "Austria",
+          "value": 484.39257000000003
+        },
+        {
+          "rank": 28,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 483.92941
+        },
+        {
+          "rank": 29,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 478.98915000000005
+        },
+        {
+          "rank": 30,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 478.69867000000005
+        },
+        {
+          "rank": 31,
+          "code": "IT",
+          "english": "Italy",
+          "value": 476.28468000000004
+        },
+        {
+          "rank": 32,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 475.98667000000006
+        },
+        {
+          "rank": 33,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 475.87348000000003
+        },
+        {
+          "rank": 34,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 473.97432000000003
+        },
+        {
+          "rank": 35,
+          "code": "IL",
+          "english": "Israel",
+          "value": 470.41518
+        },
+        {
+          "rank": 36,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 469.98539000000005
+        },
+        {
+          "rank": 37,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 465.63167000000004
+        },
+        {
+          "rank": 38,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 457.98397000000006
+        },
+        {
+          "rank": 39,
+          "code": "GR",
+          "english": "Greece",
+          "value": 457.41439
+        },
+        {
+          "rank": 40,
+          "code": "CL",
+          "english": "Chile",
+          "value": 452.27255
+        },
+        {
+          "rank": 41,
+          "code": "MT",
+          "english": "Malta",
+          "value": 448.23476000000005
+        },
+        {
+          "rank": 42,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 439.46634000000006
+        },
+        {
+          "rank": 43,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 431.78177000000005
+        },
+        {
+          "rank": 44,
+          "code": "RO",
+          "english": "Romania",
+          "value": 427.70315000000005
+        },
+        {
+          "rank": 45,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 427.11762000000004
+        },
+        {
+          "rank": 46,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 426.49823000000004
+        },
+        {
+          "rank": 47,
+          "code": "CY",
+          "english": "Cyprus",
+          "value": 424.35825000000006
+        },
+        {
+          "rank": 48,
+          "code": "MD",
+          "english": "Moldova",
+          "value": 423.99297
+        },
+        {
+          "rank": 49,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 421.05757000000006
+        },
+        {
+          "rank": 50,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 420.46889000000004
+        },
+        {
+          "rank": 51,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 419.84401
+        },
+        {
+          "rank": 52,
+          "code": "MY",
+          "english": "Malaysia",
+          "value": 414.97951000000006
+        },
+        {
+          "rank": 53,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 412.87332000000004
+        },
+        {
+          "rank": 54,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 412.29509
+        },
+        {
+          "rank": 55,
+          "code": "EC",
+          "english": "Ecuador",
+          "value": 408.90244
+        },
+        {
+          "rank": 56,
+          "code": "BN",
+          "english": "Brunei Darussalam",
+          "value": 408.06994000000003
+        },
+        {
+          "rank": 57,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 407.09179000000006
+        },
+        {
+          "rank": 58,
+          "code": "AL",
+          "english": "Albania",
+          "value": 405.42937
+        },
+        {
+          "rank": 59,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 401.50311000000005
+        },
+        {
+          "rank": 60,
+          "code": "PE",
+          "english": "Peru",
+          "value": 400.51371000000006
+        },
+        {
+          "rank": 61,
+          "code": "SA",
+          "english": "Saudi Arabia",
+          "value": 399.15166000000005
+        },
+        {
+          "rank": 62,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 392.88864
+        },
+        {
+          "rank": 63,
+          "code": "MK",
+          "english": "North Macedonia",
+          "value": 392.66777
+        },
+        {
+          "rank": 64,
+          "code": "KZ",
+          "english": "Kazakhstan",
+          "value": 386.90927000000005
+        },
+        {
+          "rank": 65,
+          "code": "GE",
+          "english": "Georgia",
+          "value": 379.75254
+        },
+        {
+          "rank": 66,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 370.96538000000004
+        },
+        {
+          "rank": 67,
+          "code": "PY",
+          "english": "Paraguay",
+          "value": 369.68350000000004
+        },
+        {
+          "rank": 68,
+          "code": "GT",
+          "english": "Guatemala",
+          "value": 368.76922
+        },
+        {
+          "rank": 69,
+          "code": "MA",
+          "english": "Morocco",
+          "value": 359.38789
+        },
+        {
+          "rank": 70,
+          "code": "LB",
+          "english": "Lebanon",
+          "value": 353.35532
+        },
+        {
+          "rank": 71,
+          "code": "XK",
+          "english": "Kosovo",
+          "value": 353.06543000000005
+        },
+        {
+          "rank": 72,
+          "code": "DO",
+          "english": "Dominican Republic",
+          "value": 341.62562
+        },
+        {
+          "rank": 73,
+          "code": "PH",
+          "english": "Philippines",
+          "value": 339.69159
+        },
+        {
+          "rank": 74,
+          "code": "KH",
+          "english": "Cambodia",
+          "value": 321.03412000000003
+        },
+        {
+          "rank": 75,
+          "code": "ZM",
+          "english": "Zambia",
+          "value": 275.21359
+        }
+      ]
+    },
+    "2022": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 542.5533200000001
+        },
+        {
+          "rank": 2,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 516.00998
+        },
+        {
+          "rank": 3,
+          "code": "JP",
+          "english": "Japan",
+          "value": 515.8546100000001
+        },
+        {
+          "rank": 4,
+          "code": "KR",
+          "english": "Korea",
+          "value": 515.41539
+        },
+        {
+          "rank": 5,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 515.1672900000001,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 6,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 511.03033000000005
+        },
+        {
+          "rank": 7,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 510.40512000000007,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 8,
+          "code": "CA",
+          "english": "Canada",
+          "value": 507.13290000000006
+        },
+        {
+          "rank": 9,
+          "code": "US",
+          "english": "United States",
+          "value": 503.93757000000005
+        },
+        {
+          "rank": 10,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 500.85301000000004
+        },
+        {
+          "rank": 11,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 499.70134,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 12,
+          "code": "AU",
+          "english": "Australia",
+          "value": 498.05094
+        },
+        {
+          "rank": 13,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 494.40463000000005
+        },
+        {
+          "rank": 14,
+          "code": "FI",
+          "english": "Finland",
+          "value": 490.21768000000003
+        },
+        {
+          "rank": 15,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 488.80099
+        },
+        {
+          "rank": 16,
+          "code": "PL",
+          "english": "Poland",
+          "value": 488.71363
+        },
+        {
+          "rank": 17,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 488.60367
+        },
+        {
+          "rank": 18,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 486.97516
+        },
+        {
+          "rank": 19,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 483.33173000000005
+        },
+        {
+          "rank": 20,
+          "code": "IT",
+          "english": "Italy",
+          "value": 481.59828000000005
+        },
+        {
+          "rank": 21,
+          "code": "AT",
+          "english": "Austria",
+          "value": 480.40585000000004
+        },
+        {
+          "rank": 22,
+          "code": "DE",
+          "english": "Germany",
+          "value": 479.79402000000005
+        },
+        {
+          "rank": 23,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 478.85267000000005
+        },
+        {
+          "rank": 24,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 476.58861
+        },
+        {
+          "rank": 25,
+          "code": "NO",
+          "english": "Norway",
+          "value": 476.52388
+        },
+        {
+          "rank": 26,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 475.49895000000004
+        },
+        {
+          "rank": 27,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 474.56865000000005
+        },
+        {
+          "rank": 28,
+          "code": "ES",
+          "english": "Spain",
+          "value": 474.30711
+        },
+        {
+          "rank": 29,
+          "code": "FR",
+          "english": "France",
+          "value": 473.85216
+        },
+        {
+          "rank": 30,
+          "code": "IL",
+          "english": "Israel",
+          "value": 473.83270000000005
+        },
+        {
+          "rank": 31,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 472.97473
+        },
+        {
+          "rank": 32,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 471.83423000000005
+        },
+        {
+          "rank": 33,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 468.53601000000003
+        },
+        {
+          "rank": 34,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 459.24291000000005
+        },
+        {
+          "rank": 35,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 456.08404
+        },
+        {
+          "rank": 36,
+          "code": "CL",
+          "english": "Chile",
+          "value": 447.97896000000003
+        },
+        {
+          "rank": 37,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 446.86061
+        },
+        {
+          "rank": 38,
+          "code": "MT",
+          "english": "Malta",
+          "value": 445.29884000000004
+        },
+        {
+          "rank": 39,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 440.35497000000004
+        },
+        {
+          "rank": 40,
+          "code": "GR",
+          "english": "Greece",
+          "value": 438.44063000000006
+        },
+        {
+          "rank": 41,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 435.92299
+        },
+        {
+          "rank": 42,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 430.35972000000004
+        },
+        {
+          "rank": 43,
+          "code": "BN",
+          "english": "Brunei Darussalam",
+          "value": 429.23191
+        },
+        {
+          "rank": 44,
+          "code": "RO",
+          "english": "Romania",
+          "value": 428.49602000000004
+        },
+        {
+          "rank": 45,
+          "code": "UA",
+          "english": "Ukrainian regions (17 of 27)",
+          "value": 426.71449,
+          "displayName": "ウクライナ（参加した17地域）"
+        },
+        {
+          "rank": 46,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 419.30427000000003
+        },
+        {
+          "rank": 47,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 417.34975000000003
+        },
+        {
+          "rank": 48,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 415.35896
+        },
+        {
+          "rank": 49,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 415.23308000000003
+        },
+        {
+          "rank": 50,
+          "code": "MD",
+          "english": "Moldova",
+          "value": 410.9354
+        },
+        {
+          "rank": 51,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 410.35698
+        },
+        {
+          "rank": 52,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 408.66503000000006
+        },
+        {
+          "rank": 53,
+          "code": "PE",
+          "english": "Peru",
+          "value": 408.24786000000006
+        },
+        {
+          "rank": 54,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 405.02046
+        },
+        {
+          "rank": 55,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 404.30374
+        },
+        {
+          "rank": 56,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 400.74404000000004
+        },
+        {
+          "rank": 57,
+          "code": "MY",
+          "english": "Malaysia",
+          "value": 388.08781000000005
+        },
+        {
+          "rank": 58,
+          "code": "KZ",
+          "english": "Kazakhstan",
+          "value": 386.28475000000003
+        },
+        {
+          "rank": 59,
+          "code": "SA",
+          "english": "Saudi Arabia",
+          "value": 382.55105000000003
+        },
+        {
+          "rank": 60,
+          "code": "CY",
+          "english": "Cyprus",
+          "value": 381.07572000000005
+        },
+        {
+          "rank": 61,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 378.663
+        },
+        {
+          "rank": 62,
+          "code": "MN",
+          "english": "Mongolia",
+          "value": 378.41987
+        },
+        {
+          "rank": 63,
+          "code": "GT",
+          "english": "Guatemala",
+          "value": 374.12187000000006
+        },
+        {
+          "rank": 64,
+          "code": "GE",
+          "english": "Georgia",
+          "value": 373.85835000000003
+        },
+        {
+          "rank": 65,
+          "code": "PY",
+          "english": "Paraguay",
+          "value": 373.15565000000004
+        },
+        {
+          "rank": 66,
+          "code": "SV",
+          "english": "El Salvador",
+          "value": 364.90364000000005
+        },
+        {
+          "rank": 67,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 358.56986
+        },
+        {
+          "rank": 68,
+          "code": "MK",
+          "english": "North Macedonia",
+          "value": 358.52212000000003
+        },
+        {
+          "rank": 69,
+          "code": "AL",
+          "english": "Albania",
+          "value": 358.43476000000004
+        },
+        {
+          "rank": 70,
+          "code": "PS",
+          "english": "Palestinian Authority",
+          "value": 355.69391
+        },
+        {
+          "rank": 71,
+          "code": "DO",
+          "english": "Dominican Republic",
+          "value": 351.31229
+        },
+        {
+          "rank": 72,
+          "code": "PH",
+          "english": "Philippines",
+          "value": 346.54739
+        },
+        {
+          "rank": 73,
+          "code": "XK",
+          "english": "Kosovo",
+          "value": 342.19442000000004
+        },
+        {
+          "rank": 74,
+          "code": "JO",
+          "english": "Jordan",
+          "value": 342.16583
+        },
+        {
+          "rank": 75,
+          "code": "MA",
+          "english": "Morocco",
+          "value": 339.36492000000004
+        },
+        {
+          "rank": 76,
+          "code": "UZ",
+          "english": "Uzbekistan",
+          "value": 335.5049
+        },
+        {
+          "rank": 77,
+          "code": "KH",
+          "english": "Cambodia",
+          "value": 328.84278
+        }
+      ]
+    },
+    "2025": {
+      "status": "published",
+      "ranks": [
+        {
+          "rank": 1,
+          "code": "SG",
+          "english": "Singapore",
+          "value": 534.90002
+        },
+        {
+          "rank": 2,
+          "code": "CN",
+          "english": "B-S-J-Z (China)",
+          "value": 526.5182500000001,
+          "displayName": "中国（北京・上海・江蘇・浙江）"
+        },
+        {
+          "rank": 3,
+          "code": "TW",
+          "english": "Chinese Taipei",
+          "value": 507.78799000000004,
+          "displayName": "チャイニーズ・タイペイ"
+        },
+        {
+          "rank": 4,
+          "code": "JP",
+          "english": "Japan",
+          "value": 502.71450000000004
+        },
+        {
+          "rank": 5,
+          "code": "MO",
+          "english": "Macao (China)",
+          "value": 501.05358000000007,
+          "displayName": "マカオ（中国）"
+        },
+        {
+          "rank": 6,
+          "code": "KR",
+          "english": "Korea",
+          "value": 500.56065000000007
+        },
+        {
+          "rank": 7,
+          "code": "IE",
+          "english": "Ireland",
+          "value": 500.44715
+        },
+        {
+          "rank": 8,
+          "code": "EE",
+          "english": "Estonia",
+          "value": 499.24425
+        },
+        {
+          "rank": 9,
+          "code": "NZ",
+          "english": "New Zealand",
+          "value": 497.04447000000005,
+          "caution": true
+        },
+        {
+          "rank": 10,
+          "code": "GB",
+          "english": "United Kingdom",
+          "value": 494.23095000000006
+        },
+        {
+          "rank": 11,
+          "code": "AU",
+          "english": "Australia",
+          "value": 490.86328000000003
+        },
+        {
+          "rank": 12,
+          "code": "CA",
+          "english": "Canada",
+          "value": 489.82555,
+          "caution": true
+        },
+        {
+          "rank": 13,
+          "code": "US",
+          "english": "United States",
+          "value": 489.51893,
+          "caution": true
+        },
+        {
+          "rank": 14,
+          "code": "PL",
+          "english": "Poland",
+          "value": 481.53744000000006
+        },
+        {
+          "rank": 15,
+          "code": "HK",
+          "english": "Hong Kong (China)",
+          "value": 480.12066000000004,
+          "displayName": "香港（中国）"
+        },
+        {
+          "rank": 16,
+          "code": "FI",
+          "english": "Finland",
+          "value": 474.29731000000004
+        },
+        {
+          "rank": 17,
+          "code": "IT",
+          "english": "Italy",
+          "value": 474.28961000000004
+        },
+        {
+          "rank": 18,
+          "code": "TR",
+          "english": "Türkiye",
+          "value": 472.09549000000004
+        },
+        {
+          "rank": 19,
+          "code": "CH",
+          "english": "Switzerland",
+          "value": 470.0529
+        },
+        {
+          "rank": 20,
+          "code": "CZ",
+          "english": "Czechia",
+          "value": 468.35668000000004
+        },
+        {
+          "rank": 21,
+          "code": "AT",
+          "english": "Austria",
+          "value": 467.21167
+        },
+        {
+          "rank": 22,
+          "code": "SE",
+          "english": "Sweden",
+          "value": 466.43629000000004
+        },
+        {
+          "rank": 23,
+          "code": "BE",
+          "english": "Belgium",
+          "value": 466.32805
+        },
+        {
+          "rank": 24,
+          "code": "DE",
+          "english": "Germany",
+          "value": 465.28206000000006
+        },
+        {
+          "rank": 25,
+          "code": "LT",
+          "english": "Lithuania",
+          "value": 464.05377000000004
+        },
+        {
+          "rank": 26,
+          "code": "PT",
+          "english": "Portugal",
+          "value": 462.02744
+        },
+        {
+          "rank": 27,
+          "code": "DK",
+          "english": "Denmark",
+          "value": 460.00949
+        },
+        {
+          "rank": 28,
+          "code": "FR",
+          "english": "France",
+          "value": 456.33453000000003
+        },
+        {
+          "rank": 29,
+          "code": "HR",
+          "english": "Croatia",
+          "value": 453.38734000000005
+        },
+        {
+          "rank": 30,
+          "code": "NO",
+          "english": "Norway",
+          "value": 452.8013,
+          "caution": true
+        },
+        {
+          "rank": 31,
+          "code": "HU",
+          "english": "Hungary",
+          "value": 452.30629000000005
+        },
+        {
+          "rank": 32,
+          "code": "ES",
+          "english": "Spain",
+          "value": 451.35575000000006
+        },
+        {
+          "rank": 33,
+          "code": "SK",
+          "english": "Slovak Republic",
+          "value": 447.96713000000005
+        },
+        {
+          "rank": 34,
+          "code": "SI",
+          "english": "Slovenia",
+          "value": 444.74764000000005
+        },
+        {
+          "rank": 35,
+          "code": "LU",
+          "english": "Luxembourg",
+          "value": 443.23219000000006
+        },
+        {
+          "rank": 36,
+          "code": "NL",
+          "english": "Netherlands",
+          "value": 441.34494,
+          "caution": true
+        },
+        {
+          "rank": 37,
+          "code": "IL",
+          "english": "Israel",
+          "value": 435.83778
+        },
+        {
+          "rank": 38,
+          "code": "CL",
+          "english": "Chile",
+          "value": 435.65582000000006
+        },
+        {
+          "rank": 39,
+          "code": "AE",
+          "english": "United Arab Emirates",
+          "value": 432.81079000000005
+        },
+        {
+          "rank": 40,
+          "code": "LV",
+          "english": "Latvia",
+          "value": 429.67871
+        },
+        {
+          "rank": 41,
+          "code": "BN",
+          "english": "Brunei Darussalam",
+          "value": 425.68088000000006
+        },
+        {
+          "rank": 42,
+          "code": "UY",
+          "english": "Uruguay",
+          "value": 423.21268000000003
+        },
+        {
+          "rank": 43,
+          "code": "GR",
+          "english": "Greece",
+          "value": 422.66261000000003
+        },
+        {
+          "rank": 44,
+          "code": "IS",
+          "english": "Iceland",
+          "value": 422.28514
+        },
+        {
+          "rank": 45,
+          "code": "UA",
+          "english": "Ukrainian regions (17 of 27)",
+          "value": 418.4229,
+          "displayName": "ウクライナ（参加した17地域）"
+        },
+        {
+          "rank": 46,
+          "code": "ME",
+          "english": "Montenegro",
+          "value": 418.37127000000004
+        },
+        {
+          "rank": 47,
+          "code": "QA",
+          "english": "Qatar",
+          "value": 418.02844000000005
+        },
+        {
+          "rank": 48,
+          "code": "CR",
+          "english": "Costa Rica",
+          "value": 416.0353
+        },
+        {
+          "rank": 49,
+          "code": "MT",
+          "english": "Malta",
+          "value": 414.62566000000004
+        },
+        {
+          "rank": 50,
+          "code": "RS",
+          "english": "Serbia",
+          "value": 414.59850000000006
+        },
+        {
+          "rank": 51,
+          "code": "RO",
+          "english": "Romania",
+          "value": 412.94947
+        },
+        {
+          "rank": 52,
+          "code": "BR",
+          "english": "Brazil",
+          "value": 408.00829000000004
+        },
+        {
+          "rank": 53,
+          "code": "MX",
+          "english": "Mexico",
+          "value": 407.93756
+        },
+        {
+          "rank": 54,
+          "code": "AL",
+          "english": "Albania",
+          "value": 407.64096,
+          "caution": true
+        },
+        {
+          "rank": 55,
+          "code": "MU",
+          "english": "Mauritius",
+          "value": 405.33343
+        },
+        {
+          "rank": 56,
+          "code": "MD",
+          "english": "Moldova",
+          "value": 403.70106000000004
+        },
+        {
+          "rank": 57,
+          "code": "CO",
+          "english": "Colombia",
+          "value": 399.26735
+        },
+        {
+          "rank": 58,
+          "code": "MY",
+          "english": "Malaysia",
+          "value": 392.77186
+        },
+        {
+          "rank": 59,
+          "code": "TH",
+          "english": "Thailand",
+          "value": 391.82964000000004
+        },
+        {
+          "rank": 60,
+          "code": "VN",
+          "english": "Viet Nam",
+          "value": 391.53666000000004
+        },
+        {
+          "rank": 61,
+          "code": "PE",
+          "english": "Peru",
+          "value": 390.13724
+        },
+        {
+          "rank": 62,
+          "code": "AR",
+          "english": "Argentina",
+          "value": 388.70426000000003
+        },
+        {
+          "rank": 63,
+          "code": "SA",
+          "english": "Saudi Arabia",
+          "value": 387.28413
+        },
+        {
+          "rank": 64,
+          "code": "BG",
+          "english": "Bulgaria",
+          "value": 386.64479000000006
+        },
+        {
+          "rank": 65,
+          "code": "EC",
+          "english": "Ecuador",
+          "value": 384.99799
+        },
+        {
+          "rank": 66,
+          "code": "KZ",
+          "english": "Kazakhstan",
+          "value": 384.79808
+        },
+        {
+          "rank": 67,
+          "code": "GE",
+          "english": "Georgia",
+          "value": 384.17862
+        },
+        {
+          "rank": 68,
+          "code": "CY",
+          "english": "Cyprus",
+          "value": 379.42867
+        },
+        {
+          "rank": 69,
+          "code": "MN",
+          "english": "Mongolia",
+          "value": 374.25273000000004
+        },
+        {
+          "rank": 70,
+          "code": "AZ",
+          "english": "Azerbaijan",
+          "value": 373.57061000000004
+        },
+        {
+          "rank": 71,
+          "code": "TJ",
+          "english": "Dushanbe (Tajikistan)",
+          "value": 368.08382,
+          "displayName": "タジキスタン（ドゥシャンベ）"
+        },
+        {
+          "rank": 72,
+          "code": "PH",
+          "english": "Philippines",
+          "value": 366.91855000000004
+        },
+        {
+          "rank": 73,
+          "code": "SV",
+          "english": "El Salvador",
+          "value": 366.43167000000005
+        },
+        {
+          "rank": 74,
+          "code": "ID",
+          "english": "Indonesia",
+          "value": 365.20527000000004
+        },
+        {
+          "rank": 75,
+          "code": "JO",
+          "english": "Jordan",
+          "value": 362.59825
+        },
+        {
+          "rank": 76,
+          "code": "MK",
+          "english": "North Macedonia",
+          "value": 357.44372000000004
+        },
+        {
+          "rank": 77,
+          "code": "PY",
+          "english": "Paraguay",
+          "value": 352.21577
+        },
+        {
+          "rank": 78,
+          "code": "PS",
+          "english": "Palestinian Authority",
+          "value": 349.87623
+        },
+        {
+          "rank": 79,
+          "code": "AM",
+          "english": "Armenia",
+          "value": 348.28569000000005
+        },
+        {
+          "rank": 80,
+          "code": "KH",
+          "english": "Cambodia",
+          "value": 347.22631
+        },
+        {
+          "rank": 81,
+          "code": "DO",
+          "english": "Dominican Republic",
+          "value": 345.54215000000005
+        },
+        {
+          "rank": 82,
+          "code": "KG",
+          "english": "Kyrgyzstan",
+          "value": 344.3976
+        },
+        {
+          "rank": 83,
+          "code": "XK",
+          "english": "Kosovo",
+          "value": 340.46438
+        },
+        {
+          "rank": 84,
+          "code": "GT",
+          "english": "Guatemala",
+          "value": 337.08081000000004
+        },
+        {
+          "rank": 85,
+          "code": "LB",
+          "english": "Lebanon",
+          "value": 330.90273
+        },
+        {
+          "rank": 86,
+          "code": "ZM",
+          "english": "Zambia",
+          "value": 324.87812
+        },
+        {
+          "rank": 87,
+          "code": "MA",
+          "english": "Morocco",
+          "value": 321.12710000000004
+        },
+        {
+          "rank": 88,
+          "code": "KE",
+          "english": "Kenya",
+          "value": 320.21398000000005
+        },
+        {
+          "rank": 89,
+          "code": "IQ",
+          "english": "Kurdistan Region (Iraq)",
+          "value": 311.53031000000004,
+          "displayName": "イラク（クルディスタン地域）"
+        },
+        {
+          "rank": 90,
+          "code": "RW",
+          "english": "Rwanda",
+          "value": 300.94391
+        }
+      ]
+    }
+  }
+}

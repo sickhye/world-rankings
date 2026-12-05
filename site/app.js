@@ -69,6 +69,7 @@ const searchInput = document.querySelector("#search-input");
 const datasetSelect = document.querySelector("#dataset-select");
 const datasetTitle = document.querySelector("#dataset-title");
 const datasetCoverage = document.querySelector("#dataset-coverage");
+const datasetKidDescription = document.querySelector("#dataset-kid-description");
 const rankingContent = document.querySelector("#ranking-content");
 const compareMessage = document.querySelector("#compare-message");
 const viewTabs = Array.from(document.querySelectorAll(".view-tab"));
@@ -105,12 +106,12 @@ function getCountryDetails(code, englishName) {
   const known = countryMetadata[code];
   if (known) return { ...known, reading: countryRuby[code]?.reading ?? "" };
   const localized = japaneseRegionNames.of(code);
-  const name = localized && !/\p{Script=Han}/u.test(localized) ? localized : englishName;
+  const name = localized || englishName;
   return { name: name || englishName, en: englishName, reading: "" };
 }
 
-function countryNameMarkup(code, fallbackName) {
-  return countryRuby[code]?.markup ?? fallbackName;
+function countryNameMarkup(code, fallbackName, preferFallback = false) {
+  return preferFallback ? fallbackName : countryRuby[code]?.markup ?? fallbackName;
 }
 
 function formatMetricValue(value) {
@@ -129,6 +130,9 @@ function formatMetricValue(value) {
   if (activeDataset.valueFormat === "area") {
     return `${new Intl.NumberFormat("ja-JP", { maximumFractionDigits: 0 }).format(value)} km²`;
   }
+  if (activeDataset.valueFormat === "score") {
+    return `${new Intl.NumberFormat("ja-JP", { maximumFractionDigits: 1 }).format(value)}点`;
+  }
   return "";
 }
 
@@ -138,12 +142,16 @@ function getRankingRows(year) {
     const code = typeof record === "string" ? record : record.code;
     const englishName = typeof record === "string" ? countryMetadata[code]?.en : record.english;
     const value = typeof record === "string" ? null : record.value ?? null;
+    const details = getCountryDetails(code, englishName);
     return {
       code,
       rank: typeof record === "string" ? index + 1 : record.rank,
       value,
       valueText: formatMetricValue(value),
-      ...getCountryDetails(code, englishName),
+      ...details,
+      name: typeof record === "object" && record.displayName ? record.displayName : details.name,
+      displayName: typeof record === "object" ? record.displayName : undefined,
+      caution: typeof record === "object" && record.caution === true,
     };
   }) ?? [];
 }
@@ -155,6 +163,16 @@ function getDatasetYears() {
 function getDatasetYearBounds() {
   const years = getDatasetYears();
   return { first: years[0] ?? 2005, last: years.at(-1) ?? 2026 };
+}
+
+function getNavigableYears() {
+  if (activeDataset.yearOptionsFromData) {
+    return getDatasetYears().filter((year) => (
+      yearStatus(year) !== "no-update" && rankingArchive.years[String(year)].ranks?.length
+    ));
+  }
+  const { first, last } = getDatasetYearBounds();
+  return Array.from({ length: last - first + 1 }, (_, index) => first + index);
 }
 
 function yearStatus(year) {
@@ -170,8 +188,7 @@ function yearOptionLabel(year) {
 }
 
 function populateYearSelect(select) {
-  const { first, last } = getDatasetYearBounds();
-  const years = Array.from({ length: last - first + 1 }, (_, index) => last - index);
+  const years = getNavigableYears().reverse();
   select.replaceChildren(...years.map((year) => {
     const option = document.createElement("option");
     option.value = String(year);
@@ -200,9 +217,10 @@ function renderRanking() {
     ? `${rows.length}か国・地域`
     : "見つからず";
   resultCount.textContent = rows.length ? `${filteredRows.length} / ${rows.length}か国・地域` : "";
-  const { first, last } = getDatasetYearBounds();
-  olderButton.disabled = year <= first;
-  newerButton.disabled = year >= last;
+  const navigableYears = getNavigableYears();
+  const currentYearIndex = navigableYears.indexOf(year);
+  olderButton.disabled = currentYearIndex <= 0;
+  newerButton.disabled = currentYearIndex < 0 || currentYearIndex >= navigableYears.length - 1;
   yearNote.hidden = true;
 
   if (!yearData) {
@@ -233,7 +251,7 @@ function renderRanking() {
       </span>
       <span class="country">
         <span class="flag" role="img" aria-label="${entry.name}の国旗">${flagEmoji(entry.code)}</span>
-        <span><span class="country-name">${countryNameMarkup(entry.code, entry.name)}</span><span class="country-en">${entry.en}</span></span>
+        <span><span class="country-name">${countryNameMarkup(entry.code, entry.name, Boolean(entry.displayName))}${entry.caution ? "*" : ""}</span><span class="country-en">${entry.en}</span></span>
       </span>
       <span class="metric-value" ${entry.valueText ? "" : "hidden"}>${entry.valueText}</span>
     `;
@@ -268,7 +286,19 @@ function renderComparison() {
     recordRank(record, index),
   ]));
   const shared = selectedData.ranks
-    .map((record, index) => ({ code: countryCode(record), rank: recordRank(record, index) }))
+    .map((record, index) => {
+      const code = countryCode(record);
+      const country = getCountryDetails(
+        code,
+        typeof record === "object" ? record.english : countryMetadata[code]?.en,
+      );
+      return {
+        code,
+        rank: recordRank(record, index),
+        name: typeof record === "object" && record.displayName ? record.displayName : country.name,
+        displayName: typeof record === "object" ? record.displayName : undefined,
+      };
+    })
     .filter(({ code }) => comparisonRanks.has(code));
 
   if (!shared.length) {
@@ -288,8 +318,7 @@ function renderComparison() {
         : "かわらない";
     const row = document.createElement("div");
     row.className = "change-row";
-    const country = getCountryDetails(entry.code, "");
-    row.innerHTML = `<span>${countryNameMarkup(entry.code, country.name)}</span><strong>${compareYear}年 #${comparisonRanks.get(entry.code)} → ${year}年 #${entry.rank} · ${trend}</strong>`;
+    row.innerHTML = `<span>${countryNameMarkup(entry.code, entry.name, Boolean(entry.displayName))}</span><strong>${compareYear}年 #${comparisonRanks.get(entry.code)} → ${year}年 #${entry.rank} · ${trend}</strong>`;
     list.append(row);
   }
   compareMessage.after(list);
@@ -361,7 +390,7 @@ function renderRace() {
     item.fill.classList.toggle("top-three", entry.rank === 3);
     item.flag.textContent = flagEmoji(entry.code);
     item.flag.setAttribute("aria-label", `${entry.name}の国旗`);
-    item.name.innerHTML = countryNameMarkup(entry.code, entry.name);
+    item.name.innerHTML = `${countryNameMarkup(entry.code, entry.name, Boolean(entry.displayName))}${entry.caution ? "*" : ""}`;
     item.value.textContent = entry.valueText;
     item.value.hidden = !entry.valueText;
   });
@@ -417,6 +446,11 @@ function selectDataset(datasetId, updateUrl = false) {
   activeDataset = config;
   rankingArchive = archive;
   datasetSelect.value = datasetId;
+  const stepLabel = config.yearOptionsFromData ? "調査" : "年（とし）";
+  olderButton.setAttribute("aria-label", `前（まえ）の${stepLabel}へ`);
+  olderButton.querySelector("small").textContent = `前（まえ）の${stepLabel}`;
+  newerButton.setAttribute("aria-label", `次（つぎ）の${stepLabel}へ`);
+  newerButton.querySelector("small").textContent = `次（つぎ）の${stepLabel}`;
   datasetTitle.textContent = config.title;
   document.title = `世界${config.title}ランキング | 年別比較`;
 
@@ -432,6 +466,8 @@ function selectDataset(datasetId, updateUrl = false) {
     : `${config.label} · ${first}〜${last}年のデータ`;
   sourceDescription.textContent = config.description;
   sourceLimitation.textContent = config.limitation;
+  datasetKidDescription.textContent = config.kidDescription ?? "";
+  datasetKidDescription.hidden = !config.kidDescription;
   sourceLink.href = config.sourceUrl;
   sourceLink.textContent = `データ出典：${config.sourceLabel}`;
 
@@ -486,9 +522,12 @@ function selectYear(year) {
 }
 
 function moveYear(amount) {
-  const year = Number(yearSelect.value) + amount;
-  const { first, last } = getDatasetYearBounds();
-  if (year >= first && year <= last) selectYear(year);
+  const years = getNavigableYears();
+  const index = years.indexOf(Number(yearSelect.value));
+  const nextIndex = index + amount;
+  if (index >= 0 && nextIndex >= 0 && nextIndex < years.length) {
+    selectYear(years[nextIndex]);
+  }
 }
 
 function renderError(error) {
@@ -572,8 +611,7 @@ async function initialize() {
     const requestedDataset = params.get("dataset");
     selectDataset(datasetCatalog[requestedDataset] ? requestedDataset : defaultDatasetId);
     const requestedYear = Number(params.get("year"));
-    const { first, last } = getDatasetYearBounds();
-    if (requestedYear >= first && requestedYear <= last) {
+    if (getNavigableYears().includes(requestedYear)) {
       yearSelect.value = String(requestedYear);
       const publishedYears = getDatasetYears().filter((year) => (
         yearStatus(year) !== "no-update" && rankingArchive.years[String(year)].ranks?.length
