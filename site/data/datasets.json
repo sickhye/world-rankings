@@ -54,6 +54,45 @@
       "description": "世界銀行の「陸地面積」を使い、面積の大きい順に並べています。",
       "limitation": "内水面を除いた陸地面積（平方キロメートル）です。最新の公表年はほかの指標より古い場合があります。値がない国・地域は順位に含めていません。",
       "raceNote": "棒の長さは陸地面積に比例しています。表示値は平方キロメートルです。"
+    },
+    "pisa-science": {
+      "label": "PISA・科学",
+      "title": "PISA・科学",
+      "file": "pisa-science.json",
+      "valueFormat": "score",
+      "yearOptionsFromData": true,
+      "sourceLabel": "OECD・PISA 2025",
+      "sourceUrl": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html",
+      "description": "OECDのPISA 2025が公表した、15歳前後の生徒の科学の平均得点です。公式表の数値を年ごとに並べています。",
+      "kidDescription": "15歳くらいの生徒が、科学で学んだことを使って考える力を調べるテストです。IQや、生まれつきの賢さを測るものではありません。",
+      "limitation": "PISAは学校に通う15歳3か月〜16歳2か月の生徒を調べるテストで、国民全員や大人の力を測るものではありません。ここでの順位は平均点を高い順に並べたものです。点数差が小さいときは、統計的に差があるとは限りません。参加しなかった国・地域や、OECDが公表していない年は載せていません。2025年のアルバニア、カナダ、オランダ、ニュージーランド、ノルウェー、アメリカは、調査の基準に一部届かず、OECDが結果の読み取りに注意を求めています（名前の * 印）。",
+      "raceNote": "棒の長さはPISAの平均得点に比例しています。点差が小さい国・地域どうしは、統計的に同じくらいの結果のことがあります。"
+    },
+    "pisa-reading": {
+      "label": "PISA・読解力",
+      "title": "PISA・読解力",
+      "file": "pisa-reading.json",
+      "valueFormat": "score",
+      "yearOptionsFromData": true,
+      "sourceLabel": "OECD・PISA 2025",
+      "sourceUrl": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html",
+      "description": "OECDのPISA 2025が公表した、15歳前後の生徒の読解力の平均得点です。公式表の数値を年ごとに並べています。",
+      "kidDescription": "15歳くらいの生徒が、文章を読んで意味をつかみ、考えたり情報を使ったりする力を調べるテストです。IQや、生まれつきの賢さを測るものではありません。",
+      "limitation": "PISAは学校に通う15歳3か月〜16歳2か月の生徒を調べるテストで、国民全員や大人の力を測るものではありません。ここでの順位は平均点を高い順に並べたものです。点数差が小さいときは、統計的に差があるとは限りません。参加しなかった国・地域や、OECDが公表していない年は載せていません。2025年のアルバニア、カナダ、オランダ、ニュージーランド、ノルウェー、アメリカは、調査の基準に一部届かず、OECDが結果の読み取りに注意を求めています（名前の * 印）。",
+      "raceNote": "棒の長さはPISAの平均得点に比例しています。点差が小さい国・地域どうしは、統計的に同じくらいの結果のことがあります。"
+    },
+    "pisa-math": {
+      "label": "PISA・数学",
+      "title": "PISA・数学",
+      "file": "pisa-math.json",
+      "valueFormat": "score",
+      "yearOptionsFromData": true,
+      "sourceLabel": "OECD・PISA 2025",
+      "sourceUrl": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html",
+      "description": "OECDのPISA 2025が公表した、15歳前後の生徒の数学の平均得点です。公式表の数値を年ごとに並べています。",
+      "kidDescription": "15歳くらいの生徒が、数学の知識を使って身近な問題を解く力を調べるテストです。IQや、生まれつきの賢さを測るものではありません。",
+      "limitation": "PISAは学校に通う15歳3か月〜16歳2か月の生徒を調べるテストで、国民全員や大人の力を測るものではありません。ここでの順位は平均点を高い順に並べたものです。点数差が小さいときは、統計的に差があるとは限りません。参加しなかった国・地域や、OECDが公表していない年は載せていません。2025年のアルバニア、カナダ、オランダ、ニュージーランド、ノルウェー、アメリカは、調査の基準に一部届かず、OECDが結果の読み取りに注意を求めています（名前の * 印）。",
+      "raceNote": "棒の長さはPISAの平均得点に比例しています。点差が小さい国・地域どうしは、統計的に同じくらいの結果のことがあります。"
     }
   }
 }
